@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru" data-theme="corporate">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Larta Prototype</title>
+    <script type="module" crossorigin src="./assets/styles-BktuFNQa.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/styles-ByWKGw_w.css">
+  </head>
+  <body>
+    <div class="prototype-shell min-h-screen">
+      <div class="prototype-backdrop"></div>
+      <header class="mx-auto max-w-[1560px] px-4 pb-6 pt-4 sm:px-6 lg:px-8">
+        <div class="header-stack">
+          <div class="glass-panel navbar rounded-[2rem] border border-white/60 px-4 shadow-2xl shadow-primary/10">
+            <div class="navbar-start gap-3">
+              <div class="brand-mark">L</div>
+              <div>
+                <p class="text-xs uppercase tracking-[0.35em] text-base-content/50">Prototype</p>
+                <a href="./index.html" class="text-lg font-semibold text-base-content">Larta B2B Portal</a>
+              </div>
+            </div>
+            <div class="navbar-center hidden xl:flex">
+              <ul class="menu menu-horizontal gap-2 rounded-full bg-base-100/70 p-2 text-sm">
+                <li><a class="active-nav" href="./index.html">Главная</a></li>
+                <li><a href="./orders.html">Список заказов</a></li>
+                <li><a href="./catalog.html">Каталог</a></li>
+                <li><a href="./ui-kit.html">UI кит</a></li>
+              </ul>
+            </div>
+            <div class="navbar-end gap-2">
+              <span class="badge badge-outline hidden border-primary/30 bg-primary/5 px-4 py-3 text-primary sm:inline-flex">
+                gh-pages ready
+              </span>
+              <div class="dropdown dropdown-end xl:hidden">
+                <button class="btn btn-circle btn-ghost" aria-label="Открыть меню">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" />
+                  </svg>
+                </button>
+                <ul class="menu dropdown-content z-10 mt-3 w-64 rounded-box border border-base-200 bg-base-100 p-2 shadow-xl">
+                  <li><a class="active-nav" href="./index.html">Главная</a></li>
+                  <li><a href="./orders.html">Список заказов</a></li>
+                  <li><a href="./catalog.html">Каталог</a></li>
+                  <li><a href="./ui-kit.html">UI кит</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="mx-auto max-w-[1560px] px-4 pb-16 sm:px-6 lg:px-8">
+        <section class="grid gap-4 lg:grid-cols-[1.15fr_0.85fr]">
+          <a href="./orders.html" class="home-route home-route-primary">
+            <div class="home-route-top">
+              <span class="home-route-index">01</span>
+              <span class="badge badge-ghost border border-white/20 bg-white/10 text-white">Ключевой сценарий</span>
+            </div>
+            <div class="home-route-body">
+              <h2 class="text-3xl font-semibold text-white sm:text-4xl">История заказов</h2>
+              <p class="max-w-xl text-sm leading-6 text-white/72 sm:text-base">
+                Основной рабочий экран клиента: фильтры, статусы, доставка, документы и список заказов в одном интерфейсе.
+              </p>
+            </div>
+            <div class="home-route-footer">
+              <span class="home-route-link">Перейти к странице</span>
+            </div>
+          </a>
+
+          <div class="grid gap-4">
+            <a href="./catalog.html" class="home-route home-route-secondary">
+              <div class="home-route-top">
+                <span class="home-route-index">02</span>
+                <span class="badge badge-ghost border border-base-300">Товары и материалы</span>
+              </div>
+              <div class="home-route-body">
+                <h2 class="text-2xl font-semibold">Каталог</h2>
+                <p class="text-sm leading-6 text-base-content/65">
+                  Каталог с фильтрами, двумя режимами отображения и добавлением товаров в корзину.
+                </p>
+              </div>
+              <div class="home-route-footer">
+                <span class="home-route-link dark-text">Открыть каталог</span>
+              </div>
+            </a>
+
+            <a href="./ui-kit.html" class="home-route home-route-secondary">
+              <div class="home-route-top">
+                <span class="home-route-index">03</span>
+                <span class="badge badge-ghost border border-base-300">Система элементов</span>
+              </div>
+              <div class="home-route-body">
+                <h2 class="text-2xl font-semibold">UI кит</h2>
+                <p class="text-sm leading-6 text-base-content/65">
+                  Базовые компоненты, состояния и шаблоны блоков, которые используются на остальных страницах прототипа.
+                </p>
+              </div>
+              <div class="home-route-footer">
+                <span class="home-route-link dark-text">Перейти в UI кит</span>
+              </div>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

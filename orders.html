@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru" data-theme="corporate">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Список заказов • Larta Prototype</title>
+    <script type="module" crossorigin src="./assets/orders-BmONawex.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/styles-BktuFNQa.js">
+    <link rel="stylesheet" crossorigin href="./assets/styles-ByWKGw_w.css">
+  </head>
+  <body>
+    <div class="prototype-shell min-h-screen">
+      <div class="prototype-backdrop"></div>
+      <header class="mx-auto max-w-[1560px] px-4 pb-6 pt-4 sm:px-6 lg:px-8">
+        <div class="glass-panel rounded-[2rem] border border-white/60 shadow-2xl shadow-primary/10">
+          <div class="navbar px-4">
+            <div class="navbar-start gap-3">
+              <div class="brand-mark">L</div>
+              <div>
+                <p class="text-xs uppercase tracking-[0.35em] text-base-content/50">Prototype</p>
+                <a href="./index.html" class="text-lg font-semibold text-base-content">Larta B2B Portal</a>
+              </div>
+            </div>
+            <div class="navbar-center hidden xl:flex">
+              <ul class="menu menu-horizontal gap-2 rounded-full bg-base-100/70 p-2 text-sm">
+                <li><a href="./index.html">Главная</a></li>
+                <li><a class="active-nav" href="./orders.html">Список заказов</a></li>
+                <li><a href="./catalog.html">Каталог</a></li>
+                <li><a href="./ui-kit.html">UI кит</a></li>
+              </ul>
+            </div>
+            <div class="navbar-end gap-2">
+              <span class="badge badge-outline hidden border-primary/30 bg-primary/5 px-4 py-3 text-primary sm:inline-flex">
+                gh-pages ready
+              </span>
+              <div class="dropdown dropdown-end xl:hidden">
+                <button class="btn btn-circle btn-ghost" aria-label="Открыть меню">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" />
+                  </svg>
+                </button>
+                <ul class="menu dropdown-content z-10 mt-3 w-64 rounded-box border border-base-200 bg-base-100 p-2 shadow-xl">
+                  <li><a href="./index.html">Главная</a></li>
+                  <li><a class="active-nav" href="./orders.html">Список заказов</a></li>
+                  <li><a href="./catalog.html">Каталог</a></li>
+                  <li><a href="./ui-kit.html">UI кит</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="header-divider"></div>
+          <div class="px-3 pb-3 sm:px-4 sm:pb-4">
+              <div class="orders-workspace">
+              <div class="orders-workspace-group">
+                <a href="./catalog.html" class="workspace-link"><span>Каталог</span></a>
+                <button type="button" class="workspace-link workspace-link-static"><span>Корзина</span><span class="workspace-badge">29</span></button>
+                <a href="./orders.html" class="workspace-link is-active"><span>История заказов</span></a>
+              </div>
+              <div class="orders-workspace-divider"></div>
+              <div class="orders-workspace-group secondary">
+                <button type="button" class="workspace-link workspace-link-static"><span>Заявки на сборку</span></button>
+                <button type="button" class="workspace-link workspace-link-static"><span>История сборок</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="mx-auto max-w-[1560px] px-4 pb-16 sm:px-6 lg:px-8">
+        <section class="space-y-6">
+          <section class="glass-panel rounded-[2rem] p-5 sm:p-6">
+            <div class="flex flex-col gap-4 xl:flex-row xl:items-end xl:justify-between">
+              <div>
+                <p class="text-sm uppercase tracking-[0.28em] text-base-content/45">История заказов</p>
+                <h1 class="mt-2 text-2xl font-semibold">Список заказов клиента</h1>
+              </div>
+              <div class="flex flex-wrap gap-2" id="status-tabs">
+                <button class="chip-toggle is-active" type="button" data-status="all">Все</button>
+                <button class="chip-toggle" type="button" data-status="processing">Оформлен</button>
+                <button class="chip-toggle" type="button" data-status="assembly">На сборке</button>
+                <button class="chip-toggle" type="button" data-status="delivered">Доставлен</button>
+                <button class="chip-toggle" type="button" data-status="returned">Возврат</button>
+              </div>
+            </div>
+
+            <div class="mt-6 grid gap-3 md:grid-cols-2 xl:grid-cols-5">
+              <label class="form-control">
+                <span class="label-text mb-2 text-sm font-medium text-base-content/60">Статус</span>
+                <select class="select select-bordered rounded-2xl bg-base-100/80" data-filter="status">
+                  <option value="all">Все</option>
+                  <option value="processing">Оформлен</option>
+                  <option value="assembly">На сборке</option>
+                  <option value="delivered">Доставлен</option>
+                  <option value="changed">Изменён</option>
+                  <option value="returned">Возвращено</option>
+                  <option value="ready">Готов к выдаче</option>
+                </select>
+              </label>
+
+              <label class="form-control">
+                <span class="label-text mb-2 text-sm font-medium text-base-content/60">Менеджер</span>
+                <select class="select select-bordered rounded-2xl bg-base-100/80" data-filter="manager">
+                  <option value="all">Все</option>
+                  <option value="Kirill Aleksandrov">Kirill Aleksandrov</option>
+                  <option value="Ryazan Inside Sales">Ryazan Inside Sales</option>
+                  <option value="Anna Petrova">Anna Petrova</option>
+                </select>
+              </label>
+
+              <label class="form-control">
+                <span class="label-text mb-2 text-sm font-medium text-base-content/60">Способ отгрузки</span>
+                <select class="select select-bordered rounded-2xl bg-base-100/80" data-filter="channel">
+                  <option value="all">Все</option>
+                  <option value="Экспресс">Экспресс</option>
+                  <option value="Стандарт">Стандарт</option>
+                  <option value="Самовывоз">Самовывоз</option>
+                  <option value="ПВЗ">ПВЗ</option>
+                </select>
+              </label>
+
+              <label class="form-control">
+                <span class="label-text mb-2 text-sm font-medium text-base-content/60">Склад</span>
+                <select class="select select-bordered rounded-2xl bg-base-100/80" data-filter="warehouse">
+                  <option value="all">Все</option>
+                  <option value="Москва">Москва</option>
+                  <option value="Казань">Казань</option>
+                  <option value="Новосибирск">Новосибирск</option>
+                </select>
+              </label>
+
+              <label class="form-control">
+                <span class="label-text mb-2 text-sm font-medium text-base-content/60">Поиск</span>
+                <div class="input input-bordered flex items-center gap-2 rounded-2xl bg-base-100/80">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 opacity-55" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="m21 21-4.35-4.35m1.85-5.15a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+                  </svg>
+                  <input type="text" class="grow" placeholder="ID заказа, контрагент, track-номер" data-filter="search" />
+                </div>
+              </label>
+            </div>
+          </section>
+
+          <section class="glass-panel rounded-[2rem] p-3 sm:p-4">
+            <div class="orders-table-shell">
+              <div class="orders-table-head">
+                <div class="orders-count" id="orders-count"></div>
+                <div class="orders-head-actions">
+                  <button class="btn btn-ghost btn-sm rounded-full border border-base-300 bg-base-100/80">Экспорт</button>
+                  <button class="btn btn-primary btn-sm rounded-full">Создать доставку</button>
+                </div>
+              </div>
+
+              <div class="hidden overflow-x-auto xl:block">
+                <table class="table orders-table">
+                  <thead>
+                    <tr>
+                      <th>ID заказа</th>
+                      <th>Дата</th>
+                      <th>Контрагент</th>
+                      <th>Менеджер</th>
+                      <th>Сумма</th>
+                      <th>Вес / объём</th>
+                      <th>Способ доставки</th>
+                      <th>Стоимость доставки</th>
+                      <th>Дата отгрузки</th>
+                      <th>Статус заказа</th>
+                      <th>Действия</th>
+                    </tr>
+                  </thead>
+                  <tbody id="orders-table-body"></tbody>
+                </table>
+              </div>
+
+              <div class="grid gap-4 xl:hidden" id="orders-cards"></div>
+              <div class="empty-state hidden" id="orders-empty">
+                <h3 class="text-xl font-semibold">Ничего не найдено</h3>
+                <p class="mt-2 text-base-content/65">Попробуйте изменить фильтры или сбросить строку поиска.</p>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

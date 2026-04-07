@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ru" data-theme="corporate">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог • Larta Prototype</title>
+    <script type="module" crossorigin src="./assets/catalog-Dp8iNmtE.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/styles-BktuFNQa.js">
+    <link rel="stylesheet" crossorigin href="./assets/styles-ByWKGw_w.css">
+  </head>
+  <body>
+    <div class="prototype-shell min-h-screen">
+      <div class="prototype-backdrop"></div>
+      <header class="mx-auto max-w-[1560px] px-4 pb-6 pt-4 sm:px-6 lg:px-8">
+        <div class="glass-panel rounded-[2rem] border border-white/60 shadow-2xl shadow-primary/10">
+          <div class="navbar px-4">
+            <div class="navbar-start gap-3">
+              <div class="brand-mark">L</div>
+              <div>
+                <p class="text-xs uppercase tracking-[0.35em] text-base-content/50">Prototype</p>
+                <a href="./index.html" class="text-lg font-semibold text-base-content">Larta B2B Portal</a>
+              </div>
+            </div>
+            <div class="navbar-center hidden xl:flex">
+              <ul class="menu menu-horizontal gap-2 rounded-full bg-base-100/70 p-2 text-sm">
+                <li><a href="./index.html">Главная</a></li>
+                <li><a href="./orders.html">Список заказов</a></li>
+                <li><a class="active-nav" href="./catalog.html">Каталог</a></li>
+                <li><a href="./ui-kit.html">UI кит</a></li>
+              </ul>
+            </div>
+            <div class="navbar-end gap-2">
+              <div class="catalog-cart-indicator hidden sm:flex">
+                <span>Корзина</span>
+                <span class="catalog-cart-badge" id="catalog-cart-badge">0</span>
+              </div>
+              <div class="dropdown dropdown-end xl:hidden">
+                <button class="btn btn-circle btn-ghost" aria-label="Открыть меню">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" />
+                  </svg>
+                </button>
+                <ul class="menu dropdown-content z-10 mt-3 w-64 rounded-box border border-base-200 bg-base-100 p-2 shadow-xl">
+                  <li><a href="./index.html">Главная</a></li>
+                  <li><a href="./orders.html">Список заказов</a></li>
+                  <li><a class="active-nav" href="./catalog.html">Каталог</a></li>
+                  <li><a href="./ui-kit.html">UI кит</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="header-divider"></div>
+          <div class="px-3 pb-3 sm:px-4 sm:pb-4">
+            <div class="orders-workspace">
+              <div class="orders-workspace-group">
+                <a href="./catalog.html" class="workspace-link is-active"><span>Каталог</span></a>
+                <button type="button" class="workspace-link workspace-link-static">
+                  <span>Корзина</span><span class="workspace-badge" id="catalog-cart-count">0</span>
+                </button>
+                <a href="./orders.html" class="workspace-link"><span>История заказов</span></a>
+              </div>
+              <div class="orders-workspace-divider"></div>
+              <div class="orders-workspace-group secondary">
+                <button type="button" class="workspace-link workspace-link-static"><span>Заявки на сборку</span></button>
+                <button type="button" class="workspace-link workspace-link-static"><span>История сборок</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="mx-auto max-w-[1560px] px-4 pb-16 sm:px-6 lg:px-8">
+        <section class="grid gap-6 xl:grid-cols-[340px_minmax(0,1fr)]">
+          <aside class="space-y-6 xl:w-[340px]">
+            <section class="glass-panel rounded-[2rem] p-5 sm:p-6">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-sm uppercase tracking-[0.28em] text-base-content/45">Каталог</p>
+                  <h1 class="mt-2 text-2xl font-semibold">Материалы и образцы</h1>
+                </div>
+                <span class="badge badge-ghost border border-base-300 whitespace-nowrap">B2B prototype</span>
+              </div>
+
+              <div class="catalog-filter-head mt-6">
+                <p class="catalog-filter-caption">Фильтры каталога</p>
+                <button class="btn btn-ghost btn-sm rounded-full border border-base-300 bg-base-100/80" type="button" id="catalog-reset-filters">
+                  Сбросить
+                </button>
+              </div>
+
+              <div class="mt-4">
+                <div class="catalog-filter-stack">
+                  <details class="catalog-filter-group" open>
+                    <summary class="catalog-filter-summary">
+                      <span>Склад</span>
+                      <span class="catalog-filter-meta">3 значения</span>
+                    </summary>
+                    <div class="catalog-filter-options">
+                      <label class="catalog-check"><input type="checkbox" value="Москва" data-filter-group="warehouse" /> <span>Москва</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="Казань" data-filter-group="warehouse" /> <span>Казань</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="Новосибирск" data-filter-group="warehouse" /> <span>Новосибирск</span></label>
+                    </div>
+                  </details>
+
+                  <details class="catalog-filter-group" open>
+                    <summary class="catalog-filter-summary">
+                      <span>Наличие</span>
+                      <span class="catalog-filter-meta">3 значения</span>
+                    </summary>
+                    <div class="catalog-filter-options">
+                      <label class="catalog-check"><input type="checkbox" value="available" data-filter-group="availability" /> <span>Доступно к заказу</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="low" data-filter-group="availability" /> <span>Мало на складе</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="preorder" data-filter-group="availability" /> <span>Под заказ</span></label>
+                    </div>
+                  </details>
+
+                  <details class="catalog-filter-group">
+                    <summary class="catalog-filter-summary">
+                      <span>Сегмент</span>
+                      <span class="catalog-filter-meta">8 значений</span>
+                    </summary>
+                    <div class="catalog-filter-options">
+                      <label class="catalog-check"><input type="checkbox" value="Трейд-маркетинг" data-filter-group="segment" /> <span>Трейд-маркетинг</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="Дерматология" data-filter-group="segment" /> <span>Дерматология</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="Retail" data-filter-group="segment" /> <span>Retail</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="Косметология" data-filter-group="segment" /> <span>Косметология</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="Медпреды" data-filter-group="segment" /> <span>Медпреды</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="Запуск продукта" data-filter-group="segment" /> <span>Запуск продукта</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="Обучение" data-filter-group="segment" /> <span>Обучение</span></label>
+                      <label class="catalog-check"><input type="checkbox" value="Полевые визиты" data-filter-group="segment" /> <span>Полевые визиты</span></label>
+                    </div>
+                  </details>
+                </div>
+              </div>
+            </section>
+
+            <section class="glass-panel rounded-[2rem] p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-sm uppercase tracking-[0.28em] text-base-content/45">Корзина</p>
+                  <h2 class="mt-2 text-xl font-semibold">Подбор материалов</h2>
+                </div>
+                <span class="catalog-total" id="catalog-cart-total">0 ₽</span>
+              </div>
+              <div class="mt-5 space-y-3" id="catalog-summary"></div>
+            </section>
+          </aside>
+
+          <section class="space-y-4">
+            <div class="catalog-toolbar">
+              <div>
+                <p class="text-sm uppercase tracking-[0.28em] text-base-content/45">Товары каталога</p>
+                <h2 class="mt-2 text-2xl font-semibold" id="catalog-count">Показано 0 из 0 позиций</h2>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <div class="catalog-view-toggle" id="catalog-view-toggle">
+                  <button class="catalog-view-button is-active" type="button" data-view="grid">Плитка</button>
+                  <button class="catalog-view-button" type="button" data-view="list">Список</button>
+                </div>
+                <button class="btn btn-ghost rounded-full border border-base-300 bg-base-100/80">Скачать остатки</button>
+                <button class="btn btn-primary rounded-full">Перейти в корзину</button>
+              </div>
+            </div>
+
+            <div class="grid gap-4 md:grid-cols-2 2xl:grid-cols-3" id="catalog-grid"></div>
+            <div class="catalog-list-shell hidden" id="catalog-list-shell">
+              <div class="overflow-x-auto">
+                <table class="table catalog-list-table">
+                  <thead>
+                    <tr>
+                      <th>SKU</th>
+                      <th>Название</th>
+                      <th>Категория</th>
+                      <th>Склад</th>
+                      <th>Наличие</th>
+                      <th>Цена</th>
+                      <th>Количество</th>
+                      <th>Действие</th>
+                    </tr>
+                  </thead>
+                  <tbody id="catalog-list-body"></tbody>
+                </table>
+              </div>
+            </div>
+            <div class="empty-state hidden glass-panel rounded-[2rem]" id="catalog-empty">
+              <h3 class="text-xl font-semibold">Под ваш фильтр ничего не найдено</h3>
+              <p class="mt-2 text-base-content/65">Попробуйте изменить категорию, склад или строку поиска.</p>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ru" data-theme="corporate">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI Kit • Larta Prototype</title>
+    <script type="module" crossorigin src="./assets/styles-BktuFNQa.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/styles-ByWKGw_w.css">
+  </head>
+  <body>
+    <div class="prototype-shell min-h-screen">
+      <div class="prototype-backdrop"></div>
+      <header class="mx-auto max-w-[1560px] px-4 pb-6 pt-4 sm:px-6 lg:px-8">
+        <div class="header-stack">
+          <div class="glass-panel navbar rounded-[2rem] border border-white/60 px-4 shadow-2xl shadow-primary/10">
+            <div class="navbar-start gap-3">
+              <div class="brand-mark">L</div>
+              <div>
+                <p class="text-xs uppercase tracking-[0.35em] text-base-content/50">Prototype</p>
+                <a href="./index.html" class="text-lg font-semibold text-base-content">Larta B2B Portal</a>
+              </div>
+            </div>
+            <div class="navbar-center hidden xl:flex">
+              <ul class="menu menu-horizontal gap-2 rounded-full bg-base-100/70 p-2 text-sm">
+                <li><a href="./index.html">Главная</a></li>
+                <li><a href="./orders.html">Список заказов</a></li>
+                <li><a href="./catalog.html">Каталог</a></li>
+                <li><a class="active-nav" href="./ui-kit.html">UI кит</a></li>
+              </ul>
+            </div>
+            <div class="navbar-end gap-2">
+              <span class="badge badge-outline hidden border-primary/30 bg-primary/5 px-4 py-3 text-primary sm:inline-flex">
+                gh-pages ready
+              </span>
+              <div class="dropdown dropdown-end xl:hidden">
+                <button class="btn btn-circle btn-ghost" aria-label="Открыть меню">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" />
+                  </svg>
+                </button>
+                <ul class="menu dropdown-content z-10 mt-3 w-64 rounded-box border border-base-200 bg-base-100 p-2 shadow-xl">
+                  <li><a href="./index.html">Главная</a></li>
+                  <li><a href="./orders.html">Список заказов</a></li>
+                  <li><a href="./catalog.html">Каталог</a></li>
+                  <li><a class="active-nav" href="./ui-kit.html">UI кит</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="mx-auto max-w-[1560px] px-4 pb-16 sm:px-6 lg:px-8">
+        <section class="glass-panel rounded-[2rem] p-7 sm:p-8 lg:p-10">
+          <div class="ui-intro">
+            <div>
+              <p class="text-sm uppercase tracking-[0.32em] text-base-content/45">UI kit</p>
+              <h1 class="mt-3 max-w-3xl text-4xl font-semibold leading-tight text-balance sm:text-5xl">
+                Основные блоки и паттерны интерфейса для будущих экранов портала.
+              </h1>
+            </div>
+            <div class="ui-intro-side">
+              <p class="text-base leading-7 text-base-content/65">
+                Страница нужна как единая точка согласования: здесь собраны базовые элементы, сервисные панели,
+                состояния заказов, карточки каталога и типовые таблицы, которые можно переиспользовать на сайте.
+              </p>
+              <div class="flex flex-wrap gap-3">
+                <a href="./orders.html" class="btn btn-primary rounded-full px-6">Открыть заказы</a>
+                <a href="./catalog.html" class="btn btn-ghost rounded-full border border-base-300 bg-base-100/70 px-6">Открыть каталог</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="mt-6 grid gap-4 lg:grid-cols-4">
+          <a href="#ui-actions" class="ui-anchor-card">
+            <span class="ui-anchor-index">01</span>
+            <h2>Кнопки и бейджи</h2>
+            <p>Primary, secondary, ghost, статусы и чипы навигации.</p>
+          </a>
+          <a href="#ui-forms" class="ui-anchor-card">
+            <span class="ui-anchor-index">02</span>
+            <h2>Формы и фильтры</h2>
+            <p>Инпуты, select, поисковые строки и фильтровые панели.</p>
+          </a>
+          <a href="#ui-cards" class="ui-anchor-card">
+            <span class="ui-anchor-index">03</span>
+            <h2>Карточки и summary</h2>
+            <p>Карточки каталога, промо-блоки и служебные панели.</p>
+          </a>
+          <a href="#ui-tables" class="ui-anchor-card">
+            <span class="ui-anchor-index">04</span>
+            <h2>Таблицы и состояния</h2>
+            <p>Шапки таблиц, строки заказов и empty state.</p>
+          </a>
+        </section>
+
+        <section class="mt-6 space-y-6">
+          <section id="ui-actions" class="glass-panel rounded-[2rem] p-6 sm:p-8">
+            <div class="ui-section-head">
+              <div>
+                <p class="ui-section-kicker">Buttons</p>
+                <h2 class="ui-section-title">Кнопки, бейджи и статусы</h2>
+              </div>
+              <p class="ui-section-copy">Основные CTA и элементы состояния, которые уже используются в прототипе.</p>
+            </div>
+
+            <div class="ui-grid mt-6">
+              <div class="ui-sample-card">
+                <p class="ui-sample-title">Кнопки</p>
+                <div class="mt-4 flex flex-wrap gap-3">
+                  <button class="btn btn-primary rounded-full px-6">Primary action</button>
+                  <button class="btn btn-ghost rounded-full border border-base-300 bg-base-100/70 px-6">Secondary</button>
+                  <button class="btn btn-sm rounded-full border-none bg-base-content text-base-100 hover:bg-primary">Compact</button>
+                </div>
+              </div>
+
+              <div class="ui-sample-card">
+                <p class="ui-sample-title">Статусы заказа</p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <span class="status-pill status-processing">Оформлен</span>
+                  <span class="status-pill status-assembly">На сборке</span>
+                  <span class="status-pill status-delivered">Доставлен</span>
+                  <span class="status-pill status-returned">Возвращено</span>
+                  <span class="status-pill status-changed">Изменён</span>
+                  <span class="status-pill status-ready">Готов к выдаче</span>
+                </div>
+              </div>
+
+              <div class="ui-sample-card">
+                <p class="ui-sample-title">Чипы и документы</p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <button class="chip-toggle is-active" type="button">Все</button>
+                  <button class="chip-toggle" type="button">Каталог</button>
+                  <button class="chip-toggle" type="button">Образцы</button>
+                  <button class="doc-pill" type="button">ТН</button>
+                  <button class="doc-pill" type="button">СФ</button>
+                  <button class="doc-pill" type="button">ТТН</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="ui-forms" class="glass-panel rounded-[2rem] p-6 sm:p-8">
+            <div class="ui-section-head">
+              <div>
+                <p class="ui-section-kicker">Forms</p>
+                <h2 class="ui-section-title">Фильтры и поля ввода</h2>
+              </div>
+              <p class="ui-section-copy">Паттерн для верхних фильтров, каталога, поиска и выбора параметров.</p>
+            </div>
+
+            <div class="ui-filter-panel mt-6">
+              <label class="form-control">
+                <span class="label-text mb-2 text-sm font-medium text-base-content/60">Статус</span>
+                <select class="select select-bordered rounded-2xl bg-base-100/80">
+                  <option>Все</option>
+                  <option>Оформлен</option>
+                  <option>На сборке</option>
+                  <option>Доставлен</option>
+                </select>
+              </label>
+
+              <label class="form-control">
+                <span class="label-text mb-2 text-sm font-medium text-base-content/60">Склад</span>
+                <select class="select select-bordered rounded-2xl bg-base-100/80">
+                  <option>Москва</option>
+                  <option>Казань</option>
+                  <option>Новосибирск</option>
+                </select>
+              </label>
+
+              <label class="form-control">
+                <span class="label-text mb-2 text-sm font-medium text-base-content/60">Поиск</span>
+                <div class="input input-bordered flex items-center gap-2 rounded-2xl bg-base-100/80">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 opacity-55" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="m21 21-4.35-4.35m1.85-5.15a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+                  </svg>
+                  <input type="text" class="grow" placeholder="Поиск по SKU, названию, контрагенту" />
+                </div>
+              </label>
+            </div>
+          </section>
+
+          <section id="ui-cards" class="glass-panel rounded-[2rem] p-6 sm:p-8">
+            <div class="ui-section-head">
+              <div>
+                <p class="ui-section-kicker">Cards</p>
+                <h2 class="ui-section-title">Карточки, мета-информация и summary</h2>
+              </div>
+              <p class="ui-section-copy">Переиспользуемые карточки для каталога, summary-блоков и dashboard-элементов.</p>
+            </div>
+
+            <div class="mt-6 grid gap-4 xl:grid-cols-[0.62fr_0.38fr]">
+              <article class="catalog-card">
+                <div class="catalog-card-media"><span>SV</span></div>
+                <div class="catalog-card-body">
+                  <div class="catalog-card-top">
+                    <div>
+                      <p class="catalog-sku">SKU-30994</p>
+                      <h3 class="catalog-card-title">Дисплей Shelf Visual 2026</h3>
+                    </div>
+                    <span class="status-pill status-in-stock">В наличии</span>
+                  </div>
+                  <p class="catalog-card-text">Карточка товара для каталога: крупный идентификатор, описание, теги, цена и блок действий.</p>
+                  <div class="catalog-card-meta">
+                    <span>POSM</span>
+                    <span>Retail</span>
+                    <span>Москва</span>
+                  </div>
+                  <div class="catalog-card-tags">
+                    <span class="catalog-tag">Сезон</span>
+                    <span class="catalog-tag">Промо</span>
+                  </div>
+                  <div class="catalog-card-footer">
+                    <div>
+                      <p class="catalog-price">12 900 ₽</p>
+                      <p class="catalog-stock">Остаток: 28 шт</p>
+                    </div>
+                    <div class="catalog-card-actions">
+                      <div class="catalog-qty">
+                        <button class="catalog-stepper" type="button">−</button>
+                        <input class="catalog-qty-input" type="number" value="2" />
+                        <button class="catalog-stepper" type="button">+</button>
+                      </div>
+                      <button class="btn btn-primary rounded-full px-5">В корзину</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <div class="space-y-4">
+                <div class="direction-card">
+                  <p class="direction-kicker">Summary card</p>
+                  <h3 class="mt-3 text-xl font-semibold">Сводка по корзине</h3>
+                  <div class="mt-4 space-y-3">
+                    <div class="catalog-summary-row"><span>Промо-стойка Larta Mini</span><span>2 шт</span></div>
+                    <div class="catalog-summary-row"><span>Набор образцов Derma Pro</span><span>1 компл</span></div>
+                  </div>
+                </div>
+
+                <div class="direction-card">
+                  <p class="direction-kicker">Info panel</p>
+                  <h3 class="mt-3 text-xl font-semibold">Сервисный блок</h3>
+                  <p class="mt-2 text-sm leading-6 text-base-content/65">
+                    Используется для пояснений, quick notes, описаний раздела и вспомогательной информации.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="ui-tables" class="glass-panel rounded-[2rem] p-6 sm:p-8">
+            <div class="ui-section-head">
+              <div>
+                <p class="ui-section-kicker">Tables</p>
+                <h2 class="ui-section-title">Таблица заказов и empty state</h2>
+              </div>
+              <p class="ui-section-copy">Паттерны для реестров, истории заказов и списков с действиями.</p>
+            </div>
+
+            <div class="orders-table-shell mt-6 overflow-hidden">
+              <div class="orders-table-head">
+                <div class="orders-count">Найдено 2 из 18 заказов</div>
+                <div class="orders-head-actions">
+                  <button class="btn btn-ghost btn-sm rounded-full border border-base-300 bg-base-100/80">Экспорт</button>
+                  <button class="btn btn-primary btn-sm rounded-full">Создать доставку</button>
+                </div>
+              </div>
+              <div class="hidden overflow-x-auto lg:block">
+                <table class="table orders-table">
+                  <thead>
+                    <tr>
+                      <th>ID заказа</th>
+                      <th>Контрагент</th>
+                      <th>Доставка</th>
+                      <th>Статус</th>
+                      <th>Документы</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="order-link">M-10377</span></td>
+                      <td>Kirill Aleksandrov, Kirill Aleksandrov</td>
+                      <td>Pony Express · 30-6555-1462</td>
+                      <td><span class="status-pill status-delivered">Доставлен</span></td>
+                      <td>
+                        <div class="flex flex-wrap gap-2">
+                          <button class="doc-pill" type="button">ТН</button>
+                          <button class="doc-pill" type="button">СФ</button>
+                          <button class="doc-pill" type="button">ТТН</button>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><span class="order-link">M-10376</span></td>
+                      <td>ООО "СБО-СПЕЦСЕРВИС"</td>
+                      <td>Pony Express · 30-6351-2111</td>
+                      <td><span class="status-pill status-assembly">На сборке</span></td>
+                      <td>
+                        <div class="flex flex-wrap gap-2">
+                          <button class="doc-pill" type="button">ТН</button>
+                          <button class="doc-pill" type="button">ТТН</button>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="empty-state mt-6 rounded-[1.5rem] border border-dashed border-base-300 bg-base-100/60">
+              <h3 class="text-xl font-semibold">Ничего не найдено</h3>
+              <p class="mt-2 text-base-content/65">Типовой empty state для списков, таблиц и фильтрации без результатов.</p>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
